@@ -5,16 +5,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task 2 - Portfolio using semantic tags</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
     <header>
-        <h1>Harshit Parmar</h1>
-        <p>Hi, I'm Harshit, a BCA student and aspiring Full Stack Developer. I'm passionate about building web
-            applications and learning new technologies.</p>
         <img src="./images/harshit.jpeg" alt="Harshit's image" width="150">
-
+        <div>
+            <h1>Harshit Parmar</h1>
+            <p>Hi, I'm Harshit, a BCA student and aspiring Full Stack Developer. I'm passionate about building web
+                applications and learning new technologies.</p>
+        </div>
         <nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -98,8 +108,23 @@
     </main>
 
     <footer>
-        &copy; 2026 Harshit Parmar. All rights reserved.
+        <p>&copy; 2026 Harshit Parmar. All rights reserved.</p>
     </footer>
+
+    <script>
+        let menuToggle = document.getElementById("menuToggle");
+        let navList = document.querySelector("nav ul");
+
+        menuToggle.addEventListener("click",() => {
+            navList.classList.toggle("active");
+
+            if(navList.classList.contains("active"))
+                menuToggle.textContent = "X";
+
+            else
+                menuToggle.textContent = "☰";
+        })
+    </script>
 </body>
 
 </html>
