@@ -31,6 +31,7 @@
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <button id="themeToggle">🌙 Dark</button>
             </ul>
         </nav>
     </header>
@@ -87,18 +88,21 @@
 
         <section id="contact">
             <h2>Contact</h2>
-            <form action="">
+            <form action="" novalidate>
                 <div>
                     <label for="nm">Name:</label>
                     <input type="text" name="nm" id="nm" required>
+                    <span class="error" id="nameError"></span>
                 </div>
                 <div>
                     <label for="mail">Email:</label>
                     <input type="email" name="email" id="mail" required>
+                    <span class="error" id="emailError"></span>
                 </div>
                 <div>
                     <label for="msg">Message:</label>
                     <textarea name="message" id="msg" placeholder="Write message here..." required></textarea>
+                    <span class="error" id="messageError"></span>
                 </div>
                 <div>
                     <button type="submit">Submit</button>
@@ -111,20 +115,7 @@
         <p>&copy; 2026 Harshit Parmar. All rights reserved.</p>
     </footer>
 
-    <script>
-        let menuToggle = document.getElementById("menuToggle");
-        let navList = document.querySelector("nav ul");
-
-        menuToggle.addEventListener("click",() => {
-            navList.classList.toggle("active");
-
-            if(navList.classList.contains("active"))
-                menuToggle.textContent = "X";
-
-            else
-                menuToggle.textContent = "☰";
-        })
-    </script>
+    <script src="script.js"></script>
 </body>
 
 </html>
