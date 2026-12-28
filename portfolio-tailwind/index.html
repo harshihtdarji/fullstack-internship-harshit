@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 2 - Portfolio using semantic tags</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="./output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <img src="./images/harshit.jpeg" alt="Image of Harshit Parmar" width="150">
+        <div>
+            <h1>Harshit Parmar</h1>
+            <p>Hi, I'm Harshit, a BCA student and aspiring Full Stack Developer. I'm passionate about building web
+                applications and learning new technologies.</p>
+        </div>
+        <nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <button id="themeToggle">🌙 Dark</button>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About</h2>
+            <p>Introduction: I am a BCA 3rd year student at LJ College of Computer Application.</p>
+            <p>Interest: I am interested in Full Stack Web Development.</p>
+            <p>Goal: My goal is to become a skilled Full Stack Developer and build useful web applications.</p>
+            <p>Experience: I have developed projects like Sadguru Tailors and PassVault.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React.js</li>
+                <li>Next.js</li>
+                <li>Node.js</li>
+                <li>MongoDB</li>
+                <li>Git & GitHub</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <article>
+                <h3>Sadguru Tailors</h3>
+                <p>Online tailoring management website with customer login, admin dashboard and order tracking.</p>
+                <a href="https://sadguru-tailors.onrender.com/" target="_blank" rel="noopener noreferrer">
+                    Visit Sadguru Tailors</a>
+            </article>
+
+            <article>
+                <h3>PassVault</h3>
+                <p>Password manager application to save, manage and copy passwords.</p>
+                <a href="https://passvaultweb.netlify.app/" target="_blank" rel="noopener noreferrer">
+                    Visit PassVault</a>
+            </article>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <article>
+                <h3>Bachelor of Computer Applications (BCA)</h3>
+                <p>College: LJ College of Computer Application</p>
+                <p>Year: 3rd Year</p>
+                <p>Status: Currently Pursuing</p>
+            </article>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <form action="" novalidate>
+                <div>
+                    <label for="nm">Name:</label>
+                    <input type="text" name="nm" id="nm" required>
+                    <span class="error" id="nameError"></span>
+                </div>
+                <div>
+                    <label for="mail">Email:</label>
+                    <input type="email" name="email" id="mail" required>
+                    <span class="error" id="emailError"></span>
+                </div>
+                <div>
+                    <label for="msg">Message:</label>
+                    <textarea name="message" id="msg" placeholder="Write message here..." required></textarea>
+                    <span class="error" id="messageError"></span>
+                </div>
+                <div>
+                    <button type="submit">Submit</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Harshit Parmar. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
