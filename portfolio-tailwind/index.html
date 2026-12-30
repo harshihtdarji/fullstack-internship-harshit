@@ -5,118 +5,222 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task 2 - Portfolio using semantic tags</title>
-    <!-- <link rel="stylesheet" href="style.css"> -->
+
     <link rel="stylesheet" href="./output.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
         rel="stylesheet">
+    <script>
+        if (localStorage.getItem("theme") === "dark") {
+            document.documentElement.classList.add("dark");
+        }
+    </script>
 </head>
 
-<body>
-    <header>
-        <img src="./images/harshit.jpeg" alt="Image of Harshit Parmar" width="150">
-        <div>
-            <h1>Harshit Parmar</h1>
-            <p>Hi, I'm Harshit, a BCA student and aspiring Full Stack Developer. I'm passionate about building web
-                applications and learning new technologies.</p>
+<body class="bg-[#F5EDE1] text-[#333333] font-['Inter'] leading-relaxed dark:bg-[#121212] dark:text-white">
+
+    <header
+        class="relative bg-[#0F1E3A] text-white p-6 pt-16 flex flex-col items-center gap-5 md:flex-row md:justify-between md:pt-6">
+
+        <button id="menuToggle"
+            class="absolute top-4 left-4 md:hidden border border-white rounded-lg px-3 py-1 cursor-pointer z-50"
+            aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <img src="./images/harshit.jpeg" alt="Image of Harshit Parmar" class="w-36 h-36 object-cover rounded-full">
+
+        <div class="text-center md:text-left max-w-xl">
+            <h1 class="text-3xl font-bold mb-2">Harshit Parmar</h1>
+            <p class="text-gray-200">
+                Hi, I'm Harshit, a BCA student and aspiring Full Stack Developer.
+                I'm passionate about building web applications and learning new technologies.
+            </p>
         </div>
+
         <nav>
-            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-                ☰
-            </button>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-                <button id="themeToggle">🌙 Dark</button>
+            <ul id="navList"
+                class="fixed top-0 left-0 z-50 h-screen w-3/4 max-w-70 -translate-x-full flex flex-col items-center justify-center gap-8 bg-[#0F1E3A] transition-transform duration-300 ease-in-out md:static md:h-auto md:w-auto md:max-w-none md:translate-x-0 md:flex-row md:gap-4 md:bg-transparent">
+
+                <li class="absolute top-4 right-4 md:hidden">
+                    <button id="closeMenu" class="text-2xl cursor-pointer" aria-label="Close navigation">
+                        ✕
+                    </button>
+                </li>
+
+                <li><a class="hover:text-[#D4AF37]" href="#about">About</a></li>
+                <li><a class="hover:text-[#D4AF37]" href="#skills">Skills</a></li>
+                <li><a class="hover:text-[#D4AF37]" href="#projects">Projects</a></li>
+                <li><a class="hover:text-[#D4AF37]" href="#education">Education</a></li>
+                <li><a class="hover:text-[#D4AF37]" href="#contact">Contact</a></li>
+
+                <li>
+                    <button id="themeToggle"
+                        class="border border-white rounded-lg px-3 py-1 hover:bg-white hover:text-[#0F1E3A] w-24 text-center whitespace-nowrap cursor-pointer">
+                        🌙 Dark
+                    </button>
+                </li>
             </ul>
         </nav>
+
+        <button id="menuOverlay" class="hidden fixed inset-0 z-40 bg-black/50 md:hidden"
+            aria-label="Close navigation menu">
+        </button>
+
     </header>
 
     <main>
-        <section id="about">
-            <h2>About</h2>
-            <p>Introduction: I am a BCA 3rd year student at LJ College of Computer Application.</p>
-            <p>Interest: I am interested in Full Stack Web Development.</p>
-            <p>Goal: My goal is to become a skilled Full Stack Developer and build useful web applications.</p>
-            <p>Experience: I have developed projects like Sadguru Tailors and PassVault.</p>
+
+        <!-- About Section -->
+        <section id="about" class="bg-white mx-4 my-6 p-6 md:p-8 rounded-xl shadow-md scroll-mt-6 dark:bg-[#1E1E1E]">
+
+            <h2 class="text-2xl font-bold text-[#0F1E3A] dark:text-white mb-5 border-b-2 border-[#D4AF37] pb-2">
+                About
+            </h2>
+
+            <div class="space-y-3 text-gray-700 dark:text-gray-200">
+                <p><strong>Introduction:</strong> I am a BCA 3rd year student at LJ College of Computer Application.</p>
+                <p><strong>Interest:</strong> I am interested in Full Stack Web Development.</p>
+                <p><strong>Goal:</strong> My goal is to become a skilled Full Stack Developer and build useful web
+                    applications.</p>
+                <p><strong>Experience:</strong> I have developed projects like Sadguru Tailors and PassVault.</p>
+            </div>
         </section>
 
-        <section id="skills">
-            <h2>Skills</h2>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>React.js</li>
-                <li>Next.js</li>
-                <li>Node.js</li>
-                <li>MongoDB</li>
-                <li>Git & GitHub</li>
+        <!-- Skills Section -->
+        <section id="skills" class="bg-white mx-4 my-6 p-6 md:p-8 rounded-xl shadow-md scroll-mt-6 dark:bg-[#1E1E1E]">
+
+            <h2 class="text-2xl font-bold text-[#0F1E3A] dark:text-white mb-5 border-b-2 border-[#D4AF37] pb-2">
+                Skills
+            </h2>
+
+            <ul class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+                <li class="bg-[#F5EDE1] text-[#0F1E3A] font-semibold text-center p-3 rounded-lg">HTML</li>
+                <li class="bg-[#F5EDE1] text-[#0F1E3A] font-semibold text-center p-3 rounded-lg">CSS</li>
+                <li class="bg-[#F5EDE1] text-[#0F1E3A] font-semibold text-center p-3 rounded-lg">JavaScript</li>
+                <li class="bg-[#F5EDE1] text-[#0F1E3A] font-semibold text-center p-3 rounded-lg">React.js</li>
+                <li class="bg-[#F5EDE1] text-[#0F1E3A] font-semibold text-center p-3 rounded-lg">Next.js</li>
+                <li class="bg-[#F5EDE1] text-[#0F1E3A] font-semibold text-center p-3 rounded-lg">Node.js</li>
+                <li class="bg-[#F5EDE1] text-[#0F1E3A] font-semibold text-center p-3 rounded-lg">MongoDB</li>
+                <li class="bg-[#F5EDE1] text-[#0F1E3A] font-semibold text-center p-3 rounded-lg">Git & GitHub</li>
             </ul>
         </section>
 
-        <section id="projects">
-            <h2>Projects</h2>
-            <article>
-                <h3>Sadguru Tailors</h3>
-                <p>Online tailoring management website with customer login, admin dashboard and order tracking.</p>
-                <a href="https://sadguru-tailors.onrender.com/" target="_blank" rel="noopener noreferrer">
-                    Visit Sadguru Tailors</a>
-            </article>
+        <!-- Projects Section -->
+        <section id="projects" class="bg-white mx-4 my-6 p-6 md:p-8 rounded-xl shadow-md scroll-mt-6 dark:bg-[#1E1E1E]">
 
-            <article>
-                <h3>PassVault</h3>
-                <p>Password manager application to save, manage and copy passwords.</p>
-                <a href="https://passvaultweb.netlify.app/" target="_blank" rel="noopener noreferrer">
-                    Visit PassVault</a>
+            <h2 class="text-2xl font-bold text-[#0F1E3A] dark:text-white mb-5 border-b-2 border-[#D4AF37] pb-2">
+                Projects
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <article class="bg-[#F5EDE1] dark:bg-[#292929] p-5 rounded-lg flex flex-col gap-3">
+                    <h3 class="text-xl font-bold text-[#0F1E3A] dark:text-white">Sadguru Tailors</h3>
+
+                    <p class="text-gray-700 dark:text-gray-300">
+                        A website for a family tailoring business with customer authentication,
+                        order management, and order tracking.
+                    </p>
+
+                    <a href="https://sadguru-tailors.onrender.com/" target="_blank" rel="noopener noreferrer"
+                        class="text-[#0F1E3A] dark:text-[#D4AF37] font-semibold underline hover:text-[#B18B22]">
+                        View Project
+                    </a>
+                </article>
+
+                <article class="bg-[#F5EDE1] dark:bg-[#292929] p-5 rounded-lg flex flex-col gap-3">
+                    <h3 class="text-xl font-bold text-[#0F1E3A] dark:text-white">PassVault</h3>
+
+                    <p class="text-gray-700 dark:text-gray-300">
+                        A password manager built with React that allows users to store,
+                        edit, delete, and copy credentials.
+                    </p>
+
+                    <a href="https://passvaultweb.netlify.app/" target="_blank" rel="noopener noreferrer"
+                        class="text-[#0F1E3A] dark:text-[#D4AF37] font-semibold underline hover:text-[#B18B22]">
+                        View Project
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education"
+            class="bg-white mx-4 my-6 p-6 md:p-8 rounded-xl shadow-md scroll-mt-6 dark:bg-[#1E1E1E]">
+
+            <h2 class="text-2xl font-bold text-[#0F1E3A] dark:text-white mb-5 border-b-2 border-[#D4AF37] pb-2">
+                Education
+            </h2>
+
+            <article class="bg-[#F5EDE1] dark:bg-[#292929] p-5 rounded-lg">
+                <h3 class="text-xl font-bold text-[#0F1E3A] dark:text-white mb-2">
+                    Bachelor of Computer Applications (BCA)
+                </h3>
+
+                <p class="text-gray-700 dark:text-gray-300">LJ College of Computer Application</p>
+                <p class="text-gray-700 dark:text-gray-300">3rd Year</p>
             </article>
         </section>
 
-        <section id="education">
-            <h2>Education</h2>
-            <article>
-                <h3>Bachelor of Computer Applications (BCA)</h3>
-                <p>College: LJ College of Computer Application</p>
-                <p>Year: 3rd Year</p>
-                <p>Status: Currently Pursuing</p>
-            </article>
-        </section>
+        <!-- Contact Section -->
+        <section id="contact" class="bg-white mx-4 my-6 p-6 md:p-8 rounded-xl shadow-md scroll-mt-6 dark:bg-[#1E1E1E]">
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <form action="" novalidate>
+            <h2 class="text-2xl font-bold text-[#0F1E3A] dark:text-white mb-5 border-b-2 border-[#D4AF37] pb-2">
+                Contact
+            </h2>
+
+            <form class="space-y-4" novalidate>
+
                 <div>
-                    <label for="nm">Name:</label>
-                    <input type="text" name="nm" id="nm" required>
-                    <span class="error" id="nameError"></span>
+                    <label for="nm" class="block font-semibold mb-1">Name</label>
+
+                    <input type="text" placeholder="Enter your name here" id="nm" name="name"
+                        class="w-full border border-gray-300 dark:border-gray-600 dark:bg-[#292929] dark:text-white dark:placeholder-gray-400 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#D4AF37]">
+
+                    <span id="nameError" class="text-red-600 text-sm"></span>
                 </div>
+
                 <div>
-                    <label for="mail">Email:</label>
-                    <input type="email" name="email" id="mail" required>
-                    <span class="error" id="emailError"></span>
+                    <label for="mail" class="block font-semibold mb-1">Email</label>
+
+                    <input type="email" placeholder="Enter your email here" id="mail" name="email"
+                        class="w-full border border-gray-300 dark:border-gray-600 dark:bg-[#292929] dark:text-white dark:placeholder-gray-400 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#D4AF37]">
+
+                    <span id="emailError" class="text-red-600 text-sm"></span>
                 </div>
+
                 <div>
-                    <label for="msg">Message:</label>
-                    <textarea name="message" id="msg" placeholder="Write message here..." required></textarea>
-                    <span class="error" id="messageError"></span>
+                    <label for="msg" class="block font-semibold mb-1">Message</label>
+
+                    <textarea id="msg" placeholder="Enter your message here..." name="message" rows="5"
+                        class="w-full border border-gray-300 dark:border-gray-600 dark:bg-[#292929] dark:text-white dark:placeholder-gray-400 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#D4AF37]"></textarea>
+
+                    <span id="messageError" class="text-red-600 text-sm"></span>
                 </div>
-                <div>
-                    <button type="submit">Submit</button>
-                </div>
+
+                <button type="submit"
+                    class="bg-[#0F1E3A] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#D4AF37] hover:text-[#0F1E3A] cursor-pointer transition">
+                    Send Message
+                </button>
+
             </form>
+            <p id="successMessage" class="hidden text-green-600 text-center mt-4">
+                Your message has been sent successfully!
+            </p>
         </section>
+
     </main>
 
-    <footer>
+    <footer class="bg-[#0F1E3A] text-white text-center p-5 mt-8">
         <p>&copy; 2026 Harshit Parmar. All rights reserved.</p>
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 
 </html>

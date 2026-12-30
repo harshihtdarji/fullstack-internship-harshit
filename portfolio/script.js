@@ -1,18 +1,17 @@
-let menuToggle = document.getElementById("menuToggle");
-let navList = document.querySelector("nav ul");
+const menuToggle = document.getElementById("menuToggle");
+const navList = document.querySelector("nav ul");
 
 menuToggle.addEventListener("click", () => {
     navList.classList.toggle("active");
 
     if (navList.classList.contains("active"))
         menuToggle.textContent = "X";
-
     else
         menuToggle.textContent = "☰";
-})
+});
 
-let body = document.querySelector("body");
-let themeToggle = document.querySelector("#themeToggle");
+const body = document.querySelector("body");
+const themeToggle = document.querySelector("#themeToggle");
 
 themeToggle.addEventListener("click", () => {
     body.classList.toggle("dark-theme");
@@ -21,31 +20,33 @@ themeToggle.addEventListener("click", () => {
         localStorage.setItem("theme", "dark");
         themeToggle.textContent = "☀️Light";
     }
-
     else {
         localStorage.setItem("theme", "light");
         themeToggle.textContent = "🌙Dark";
     }
-})
+});
 
 if (localStorage.getItem("theme") === "dark") {
     body.classList.add("dark-theme");
     themeToggle.textContent = "☀️Light";
 }
 
-let contactform = document.querySelector("#contact form");
-let nameInput = document.querySelector("#nm");
-let emailInput = document.querySelector("#mail");
-let messageInput = document.querySelector("#msg");
-let nameInputSpan = document.querySelector("#nameError");
-let emailInputSpan = document.querySelector("#emailError");
-let messageInputSpan = document.querySelector("#messageError");
+const contactform = document.querySelector("#contact form");
+const nameInput = document.querySelector("#nm");
+const emailInput = document.querySelector("#mail");
+const messageInput = document.querySelector("#msg");
+
+const nameInputSpan = document.querySelector("#nameError");
+const emailInputSpan = document.querySelector("#emailError");
+const messageInputSpan = document.querySelector("#messageError");
 
 contactform.addEventListener("submit", (event) => {
     event.preventDefault();
+
     let isValid = true;
 
-    let nameValue = nameInput.value.trim();
+    const nameValue = nameInput.value.trim();
+
     if (nameValue === "") {
         nameInputSpan.textContent = "Name is required";
         isValid = false;
@@ -53,8 +54,8 @@ contactform.addEventListener("submit", (event) => {
     else
         nameInputSpan.textContent = "";
 
-    let emailValue = emailInput.value.trim();
-    let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const emailValue = emailInput.value.trim();
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
     if (emailValue === "") {
         emailInputSpan.textContent = "Email id required";
@@ -62,18 +63,17 @@ contactform.addEventListener("submit", (event) => {
     }
     else {
         emailInputSpan.textContent = "";
-        let test = emailPattern.test(emailValue);
-        if (test)
-            emailInputSpan.textContent = "";
 
-        else {
+        const test = emailPattern.test(emailValue);
+
+        if (!test) {
             emailInputSpan.textContent = "Invalid email";
             isValid = false;
         }
     }
 
-    let messageValue = messageInput.value.trim();
-    let minMessageLength = 20;
+    const messageValue = messageInput.value.trim();
+    const minMessageLength = 20;
 
     if (messageValue === "") {
         messageInputSpan.textContent = "Message is required";
@@ -87,5 +87,5 @@ contactform.addEventListener("submit", (event) => {
         messageInputSpan.textContent = "";
 
     if (isValid)
-        alert("Form submitted successfully")
+        alert("Form submitted successfully");
 });
