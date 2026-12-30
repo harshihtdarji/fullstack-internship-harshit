@@ -73,6 +73,18 @@ Created a personal portfolio using semantic HTML5.
 
 **Key Learning:** DOM manipulation, event listeners, LocalStorage, regular expressions and template literals.
 
+## Day 5 – Tailwind CSS Portfolio & Deployment
+
+- Created a separate copy of my portfolio using Tailwind CSS.
+- Added responsive layouts using Tailwind breakpoints.
+- Implemented dark mode and mobile navigation.
+- Added JavaScript form validation.
+- Deployed the portfolio on Netlify.
+
+**GitHub:** [View Tailwind Portfolio] https://github.com/harshihtdarji/fullstack-internship-harshit/tree/main/portfolio-tailwind
+
+**Live Demo:** [View Live Portfolio] https://harshit-portfolio-codesprint.netlify.app/
+
 ---
 
 # 🛠️ Technologies & Tools
