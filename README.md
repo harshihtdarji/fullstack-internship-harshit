@@ -97,6 +97,25 @@ Created a personal portfolio using semantic HTML5.
 
 ---
 
+### Task 6 – React Portfolio
+
+**Completed Work:**
+- Created a React application using Vite.
+- Divided the portfolio into reusable components: Navbar, Hero, About, Skills, Projects, Education, Contact, and Footer.
+- Implemented responsive navigation with a mobile menu using `useState`.
+- Added Dark Mode and Light Mode toggle using `useState`.
+- Used `localStorage` to save the selected theme across page refreshes.
+- Passed project data from an array of objects to the Projects component using props.
+- Rendered project cards dynamically using `.map()`.
+- Styled the portfolio using Tailwind CSS.
+- Added contact form validation for name, email, and message fields.
+- Added success message after valid form submission.
+- Made project links open in new tabs.
+- Improved responsive layout for mobile and desktop screens.
+
+**Technologies Used:**
+React.js, Vite, JavaScript, Tailwind CSS, HTML
+
 
 **GitHub Repository:** [View Repository](https://github.com/harshihtdarji/fullstack-internship-harshit)
 
